@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SecureUserManagement/SecureUserManagement.csproj" />
+  <Project Path="SecureUserManagementTests/SecureUserManagementTests.csproj" />
+</Solution>
